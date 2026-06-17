@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" fill="#1a1a1a"/>
+  <path d="M20 45 L50 25 L80 45 L80 50 L20 50 Z" fill="#e8a833"/>
+  <text x="50" y="75" font-family="Arial Black, sans-serif" font-size="28" font-weight="900" fill="#fff" text-anchor="middle">RJK</text>
+</svg>
