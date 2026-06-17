@@ -1,0 +1,7 @@
+Coloque o arquivo da logo nesta pasta com o nome:
+
+logo.png  (ou logo.jpg / logo.svg — ajuste no código se mudar a extensão)
+
+Recomendado: imagem com fundo transparente (PNG) ou a logo
+que você já tem do Instagram. Aparece automaticamente no
+header e na seção sobre.
